@@ -1,0 +1,406 @@
+/* Мобильная адаптация для страницы отзывов */
+@media (max-width: 1024px) {
+  .hero {
+    height: 70vh;
+  }
+  
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .page-content {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Геро-секция для мобильных */
+  .hero {
+    height: 50vh;
+    min-height: 300px;
+  }
+  
+  .hero-video {
+    object-position: center;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+    margin-top: 30px;
+  }
+  
+  /* Шапка сайта для мобильных */
+  .site-header {
+    padding: 0.8rem 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .logo {
+    font-size: 1.3rem;
+    z-index: 1001;
+  }
+  
+  .mobile-menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 1001;
+    padding: 0.5rem;
+  }
+  
+  .main-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 300px;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.95);
+    flex-direction: column;
+    padding: 5rem 2rem 2rem;
+    transition: right 0.3s ease;
+    z-index: 1000;
+  }
+  
+  .main-menu.mobile-menu-open {
+    right: 0;
+  }
+  
+  .menu-link {
+    display: block;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    color: #d6b6b6;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .menu-link:hover,
+  .menu-link.active {
+    color: white;
+    background: rgba(255, 107, 107, 0.2);
+    border-left: 4px solid #ff6b6b;
+  }
+  
+  /* Основной контент для мобильных */
+  .page-content {
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    max-width: 100%;
+  }
+  
+  /* Форма отзыва для мобильных */
+  .review-form-section {
+    margin-bottom: 2rem;
+  }
+  
+  .form-title {
+    font-size: 1.4rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+  
+  .review-count {
+    font-size: 0.9rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .review-form {
+    padding: 1.2rem;
+    border-radius: 8px;
+    margin: 0 auto;
+  }
+  
+  .review-textarea {
+    font-size: 1rem;
+    padding: 0.8rem;
+    min-height: 120px;
+  }
+  
+  .form-footer {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+  }
+  
+  .submit-button {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    order: 2;
+  }
+  
+  .checkbox-label {
+    order: 1;
+    justify-content: center;
+    margin-top: 0;
+  }
+  
+  /* Отзывы для мобильных */
+  .reviews-list {
+    margin-top: 2rem;
+  }
+  
+  .review-card {
+    padding: 1.2rem 0;
+    margin-bottom: 1.2rem;
+  }
+  
+  .review-author {
+    margin-bottom: 0.8rem;
+  }
+  
+  .author-avatar {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .author-name {
+    font-size: 1rem;
+  }
+  
+  .review-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 0.8rem;
+  }
+  
+  .review-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+  }
+  
+  .review-date {
+    color: #666;
+  }
+  
+  .review-action {
+    color: #3b82f6;
+    text-decoration: none;
+    font-size: 0.8rem;
+  }
+  
+  /* Подвал для мобильных */
+  .footer {
+    padding: 2rem 1rem;
+    margin-top: 2rem;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+  }
+  
+  .footer-socials {
+    order: -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    float: none;
+    margin-top: 0;
+  }
+  
+  .socials-text {
+    font-size: 1rem;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .footer-social-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0f0f0;
+    transition: transform 0.3s ease;
+  }
+  
+  .footer-social-icon:hover {
+    transform: scale(1.1);
+  }
+  
+  .footer-social-icon img {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .footer-logo img,
+  .footer-copyright img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .footer-logo img {
+    max-width: 120px;
+  }
+  
+  .footer-copyright img {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 40vh;
+    min-height: 250px;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+    margin-top: 20px;
+  }
+  
+  .site-header {
+    padding: 0.6rem 0.8rem;
+  }
+  
+  .logo {
+    font-size: 1.2rem;
+  }
+  
+  .mobile-menu-toggle {
+    font-size: 1.3rem;
+  }
+  
+  .page-content {
+    margin: 1rem auto;
+    padding: 0 0.8rem;
+  }
+  
+  .form-title {
+    font-size: 1.3rem;
+  }
+  
+  .review-form {
+    padding: 1rem;
+  }
+  
+  .review-textarea {
+    font-size: 0.9rem;
+    padding: 0.7rem;
+  }
+  
+  .submit-button {
+    padding: 0.9rem;
+    font-size: 1rem;
+  }
+  
+  .review-card {
+    padding: 1rem 0;
+  }
+  
+  .author-avatar {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .author-name {
+    font-size: 0.95rem;
+  }
+  
+  .review-text {
+    font-size: 0.9rem;
+  }
+  
+  .review-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+  
+  .footer {
+    padding: 1.5rem 0.8rem;
+  }
+  
+  .footer-social-icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .footer-social-icon img {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Улучшение для сенсорных экранов */
+@media (hover: none) {
+  .menu-link:hover {
+    color: #d6b6b6;
+    background: none;
+    border-left: none;
+  }
+  
+  .menu-link.active {
+    color: white;
+    background: rgba(255, 107, 107, 0.2);
+    border-left: 4px solid #ff6b6b;
+  }
+  
+  .submit-button:hover {
+    background-color: #3b82f6;
+  }
+  
+  .review-action:hover {
+    text-decoration: none;
+  }
+}
+
+/* Утилиты для мобильных */
+.mobile-menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-toggle {
+    display: block;
+  }
+  
+  .main-menu:not(.mobile-menu-open) {
+    display: none;
+  }
+}
+
+/* Оптимизация загрузки видео для мобильных */
+@media (max-width: 768px) and (orientation: portrait) {
+  .hero-video {
+    object-fit: cover;
+  }
+}
+
+/* Улучшение доступности для сенсорных устройств */
+@media (max-width: 768px) {
+  .submit-button,
+  .review-action,
+  .menu-link {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .checkbox-label {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
